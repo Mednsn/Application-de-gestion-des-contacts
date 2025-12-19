@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="main.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark z-10 border-bottom bg-blue">
+        <div class="container">
+            <a class="navbar-brand fw-bolder hover-title" href="index.html">ConnectSys</a>
+            <button class="rounded-2 px-2 py-1 bg-clip  fw-semibold border-1 custom-hover-shadow"><a href="login.html" class="no-underline text-white">connexion</a></button>
+        </div>
+        <!-- <div class="container">
+            <a class="navbar-brand fw-bolder hover-title" href="index.html">ConnectSys</a>
+            <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle text-white" href="#" id="userName" role="button">
+                    Ahmed
+                </a>
+                <ul id="userMenu" class="dropdown-menu">
+                    <li>
+                        <a class="dropdown-item" href="profil.html">
+                            👤 Détails du profil
+                        </a>
+                    </li>
+                    <li>
+                        <hr class="dropdown-divider">
+                    </li>
+                    <li>
+                        <a class="dropdown-item text-danger" href="logout.html">
+                            🚪 Déconnexion
+                        </a>
+                    </li>
+                </ul>
+            </li>
+        </div> -->
+    </nav>
+
+   <section class="container mt-5">
+    <div class="row justify-content-center bg-gray-100 py-3 rounded">
+        <div class="col-md-6">
+
+            <h3 class="text-center mb-4">Inscription</h3>
+
+            <form id="inscription" action="inscription.php" method="POST">
+                <div class="mb-3">
+                    <label for="username" class="form-label">Nom d'utilisateur</label>
+                    <input type="text" name="username" class="form-control border-1" id="username"
+                           placeholder="Entrer votre nom d'utilisateur">
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">Email d'utilisateur</label>
+                    <input type="email" name="email" class="form-control border-1" id="email"
+                           placeholder="Entrer votre email">
+                </div>
+                <div class="mb-3">
+                    <label for="password" class="form-label">Mot de passe</label>
+                    <input type="password" name="password" class="form-control border-1" id="password"
+                           placeholder="Entrer votre mot de pase" >
+                </div>
+                <div class="mb-3">
+                    <label for="confirmPsswd" class="form-label">Confirmer le mot de passe</label>
+                    <input type="password" name="confirmPsswd" class="form-control border-1" id="confirmPsswd"
+                           placeholder="Confirmer votre mot de pass" >
+                </div>
+                <div class="d-grid">
+                    <button type="submit" class="btn px-5 py-2 bg-clip text-white fw-semibold btn-success">S'inscrire</button>
+                </div>
+                <div class="text-center mt-3">
+                    <a href="login.html">Déjà un compte ? Se connecter</a>
+                </div>
+            </form>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+    <script src="script1.js"></script>
+</body>
+
+</html>
