@@ -16,9 +16,6 @@ if ($id_update > 0) {
 
     $contact = $reslt[0];
 }
-var_dump($reslt);
-
-
 ?>
 <!DOCTYPE html>
 <html lang="en">

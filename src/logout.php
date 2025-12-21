@@ -1,7 +1,6 @@
-<?php 
-session_start();
-session_unset();
+<?php
+session_start(); 
+$_SESSION = [];
 session_destroy();
-require 'config.php';
-echo $_SESSION['email'];
-
+header('location: index.html');
+?>
