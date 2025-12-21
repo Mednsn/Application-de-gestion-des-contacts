@@ -36,7 +36,7 @@ $_SESSION['id']=$user['id'];
 <body>
     <nav class="navbar navbar-expand-lg navbar-dark z-10 border-bottom bg-blue">
         <div class="container">
-            <a class="navbar-brand fw-bolder hover-title" href="index.html">ConnectSys</a>
+            <a class="navbar-brand fw-bolder hover-title" href="#">ConnectSys</a>
             <li class="nav-item dropdown">
                 <a class="nav-link dropdown-toggle text-white" href="#" id="userName" role="button">
                     <?php echo $user['name_user'] ?>
@@ -102,7 +102,7 @@ $_SESSION['id']=$user['id'];
 
 
 
-    <script src="script.js"></script>
+    <script src="scripts/script.js"></script>
 </body>
 
 </html>
