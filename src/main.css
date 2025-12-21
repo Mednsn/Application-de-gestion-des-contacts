@@ -12023,3 +12023,7 @@ background: #3aed37;
 .no-underline {
   text-decoration: none !important;
 }
+.hovered:hover{
+  font-style: oblique;
+  box-shadow: 0 1px 3px #000;
+}

@@ -1,9 +1,12 @@
 <?php
 session_start();
+require 'config.php' ;
+$_SESSION['email']=$_POST['email'];
+// var_dump($_SESSION['email']);
+// exit;
 if (isset($_POST['submit'])) {
     exit;
 }
-require 'config.php' ;
 if(empty($_POST["username"])){
   echo "aucune valeur";
   exit;

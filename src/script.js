@@ -6,6 +6,4 @@
     });
     console.log(22233);
     
-// let inscrire=document.forms["inscription"];
-// console.log(inscrire);
 

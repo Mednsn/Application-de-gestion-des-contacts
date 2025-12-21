@@ -7,7 +7,7 @@ if (!isset($_SESSION['email'])) {
 }
 
 $email = trim($_SESSION['email']);
-$sql = "SELECT name_user, email FROM users WHERE email = ?";
+$sql = "SELECT name_user, id, date_connection FROM users WHERE email = ?";
 $stmt = $conn->prepare($sql);
 $stmt->execute([$email]);
 $users = $stmt->fetchAll(PDO::FETCH_ASSOC);
@@ -19,8 +19,8 @@ if (count($users) == 0) {
 }
 
 $user = $users[0];
-// var_dump($user) ;
-exit;
+$id_user=$user['id'];
+$_SESSION['id']=$user['id'];
 ?>
 
 <!DOCTYPE html>
@@ -51,7 +51,7 @@ exit;
                         <hr class="dropdown-divider">
                     </li>
                     <li>
-                        <a class="dropdown-item text-danger" href="logout.html">
+                        <a class="dropdown-item text-danger" href="logout.php">
                             🚪 Déconnexion
                         </a>
                     </li>
@@ -89,7 +89,7 @@ exit;
 
                         <hr>
                         <div class="text-end">
-                            <a href="contact.html" class="btn bg-primary"> Gérer mes contacts
+                            <a href="contact.php" class="btn bg-primary"> Gérer mes contacts
                             </a>
                         </div>
 
